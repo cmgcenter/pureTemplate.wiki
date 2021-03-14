@@ -1,0 +1,1 @@
+Licence: MIT (FREE FOR ALL)

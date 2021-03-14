@@ -9,11 +9,11 @@ siteMap($map, $type)
 Change:
 $viewsPath, $LayoutPath, $cachePath and Set your path/to especific folders.
 Example:
-<ul>
 <li>$viewsPath = "yourproject/app/views/";</li>
 <li>$LayoutPath= "yourproject/app/layout/";</li>
 <li>$cachePath = "yourproject/app/cache/";</li>
-</ul>
+
+
 #step 2: in your controllers call function SiteMap($map, $type)
 ```php
 $router->get('/sitemap/(.*)', function($type)
@@ -27,7 +27,6 @@ $router->get('/sitemap/(.*)', function($type)
 	siteMap($map, $type);
 });
 ```
-<ul>
+
 <li>#map = array with all data you want to display</li>
 <li>#type = name of data, likes: users, posts, stores, items, videos, photos....</li>
-</ul>
